@@ -6,7 +6,9 @@ info:
 http:
   method: GET
   url: http://localhost:8080/tanks/999
-  auth: inherit
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ0ZXN0dXNlciIsInJvbGUiOiJST0xFX1VTRVIiLCJpYXQiOjE3OTYzMzY2ODcsImV4cCI6MTc5NjQyMzA4N30.5ot7Jsw3t6s8Jd8Gwqtb6Xxjby8en-dhFugY_zpiKhlAFENza6lAVH06P_R2HqyW-BNoW2UH_EBWxtD-AL2fLw
 
 settings:
   encodeUrl: true
