@@ -45,8 +45,8 @@ Iguergaziz Yanis
 Application backend développée avec **Spring Boot** permettant de gérer une base de données de **Nations** et de **Chars** inspirée de l'univers *World of Tanks*.
 
 ## Équipe du projet
-* **Membre 1 :** Modélisation JPA, entités (`NationEntity`, `TankEntity`) et repositories
-* **Membre 2 :** Services métier, DTO et contrôleurs REST (`/nations`, `/tanks`)
+* **Membre 1 (Journée Gabriel) :** Modélisation JPA, entités (`NationEntity`, `TankEntity`) et repositories
+* **Membre 2 (Yanis Iguergaziz) :** Services métier, DTO et contrôleurs REST (`/nations`, `/tanks`)
 * **Membre 3 (Mael Floch) :** Gestion globale des erreurs (`GlobalExceptionHandler`), configuration Docker/Maven, collection de tests Bruno et suivi de projet
 
 ---
