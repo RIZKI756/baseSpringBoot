@@ -39,3 +39,34 @@ The `-v` option deletes the database volume, so **all stored database data will 
 Journée Gabriel
 Floc'h Mael 
 Iguergaziz Yanis
+
+# API REST — World of Tanks (`baseSpringBoot`)
+
+Application backend développée avec **Spring Boot** permettant de gérer une base de données de **Nations** et de **Chars** inspirée de l'univers *World of Tanks*.
+
+## Équipe du projet
+* **Membre 1 :** Modélisation JPA, entités (`NationEntity`, `TankEntity`) et repositories
+* **Membre 2 :** Services métier, DTO et contrôleurs REST (`/nations`, `/tanks`)
+* **Membre 3 (Mael Floch) :** Gestion globale des erreurs (`GlobalExceptionHandler`), configuration Docker/Maven, collection de tests Bruno et suivi de projet
+
+---
+
+## Stack technique
+* **Langage :** Java 21
+* **Framework :** Spring Boot 4.1.1 (Spring Web, Spring Data JPA, Jakarta Validation)
+* **Outils :** Lombok, Maven
+* **Base de données :** PostgreSQL & Adminer
+* **Conteneurisation :** Docker & Docker Compose
+* **Tests API :** Bruno (`bruno/wot-api`)
+
+---
+
+## Lancement du projet avec Docker
+
+### Prérequis
+* [Docker Desktop](https://www.docker.com/products/docker-desktop/) installé et démarré.
+
+### Démarrer les conteneurs
+À la racine du projet, exécuter :
+```bash
+docker compose up -d --build
