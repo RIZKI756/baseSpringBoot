@@ -1,0 +1,29 @@
+info:
+  name: 06 - Error 400 Validation
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/tanks
+  body:
+    type: json
+    data: |-
+      {
+        "name": "IS-7",
+        "tier": 15,
+        "type": "HEAVY",
+        "baseHp": 2400,
+        "baseArmor": 150,
+        "baseViewRange": 400,
+        "baseSpeed": 60,
+        "nationId": 1
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

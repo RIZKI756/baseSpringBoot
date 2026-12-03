@@ -6,6 +6,8 @@ import lombok.Setter;
 
 @Entity
 @Table(name = "tanks")
+@Getter
+@Setter
 public class TankEntity {
 
     @Id
@@ -26,10 +28,7 @@ public class TankEntity {
     private Integer baseViewRange;
     private Integer baseSpeed;
 
-    @Getter 
-    @Setter
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "nation_id", nullable = false)
     private NationEntity nation;
-
 }
