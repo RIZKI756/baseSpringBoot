@@ -6,6 +6,9 @@ import com.basespringboot.entity.NationEntity;
 import com.basespringboot.entity.TankEntity;
 import com.basespringboot.repository.NationRepository;
 import com.basespringboot.repository.TankRepository;
+
+import lombok.RequiredArgsConstructor;
+
 import java.util.List;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
@@ -14,15 +17,11 @@ import org.springframework.web.server.ResponseStatusException;
 
 @Service
 @Transactional
+@RequiredArgsConstructor 
 public class TankServiceImpl implements TankService {
 
     private final TankRepository tankRepository;
     private final NationRepository nationRepository;
-
-    public TankServiceImpl(TankRepository tankRepository, NationRepository nationRepository) {
-        this.tankRepository = tankRepository;
-        this.nationRepository = nationRepository;
-    }
 
     @Override
     @Transactional(readOnly = true)
