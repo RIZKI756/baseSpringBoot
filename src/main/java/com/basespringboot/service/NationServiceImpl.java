@@ -4,6 +4,9 @@ import com.basespringboot.dto.NationRequest;
 import com.basespringboot.dto.NationResponse;
 import com.basespringboot.entity.NationEntity;
 import com.basespringboot.repository.NationRepository;
+
+import lombok.RequiredArgsConstructor;
+
 import java.util.List;
 import org.springframework.dao.DataIntegrityViolationException;
 import org.springframework.http.HttpStatus;
@@ -13,12 +16,9 @@ import org.springframework.web.server.ResponseStatusException;
 
 @Service
 @Transactional(readOnly = true)
+@RequiredArgsConstructor 
 public class NationServiceImpl implements NationService {
-    private final NationRepository nations;
-
-    public NationServiceImpl(NationRepository nations) {
-        this.nations = nations;
-    }
+    private final NationRepository nations; 
 
     @Override
     public List<NationResponse> findAll() {
