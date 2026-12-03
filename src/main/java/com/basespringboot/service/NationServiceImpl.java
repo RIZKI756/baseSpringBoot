@@ -18,7 +18,11 @@ import org.springframework.web.server.ResponseStatusException;
 @Transactional(readOnly = true)
 @RequiredArgsConstructor 
 public class NationServiceImpl implements NationService {
-    private final NationRepository nations; 
+    private final NationRepository nations;
+
+    public NationServiceImpl(NationRepository nations) {
+        this.nations = nations;
+    }
 
     @Override
     public List<NationResponse> findAll() {
